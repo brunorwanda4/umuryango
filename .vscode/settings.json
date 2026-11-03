@@ -1,12 +1,23 @@
 {
-  "i18n-ally.localesPaths": ["frontend/src/messages"],
-  "i18n-ally.sourceLanguage": "en",
-  "i18n-ally.displayLanguage": "en",
-  "i18n-ally.keystyle": "nested",
-  "i18n-ally.enabledParsers": ["json"],
-  "i18n-ally.namespace": false,
-  "i18n-ally.pathMatcher": "{locale}.json",
-  "i18n-ally.enabledFrameworks": ["custom"],
-  "i18n-ally.editor.preferEditor": true,
-  "i18n-ally.extract.autoDetect": true
+  "search.exclude": {
+    "**/.sst": true
+  },
+  "task.allowAutomaticTasks": true,
+  "typescript.tsserver.experimental.enableProjectDiagnostics": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "debug.openDebug": "neverOpen",
+  "problems.autoReveal": true,
+  "terminal.integrated.hideOnStartup": "always",
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "terminal.integrated.inheritEnv": false,
+  "jestrunner.configPath": "jest.unit.config.cjs",
+  "compile-hero.disable-compile-files-on-did-save-code": true,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
